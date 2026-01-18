@@ -25,6 +25,8 @@ document.addEventListener('DOMContentLoaded', function() {
     // Add event listeners
     document.getElementById('incomeInput').addEventListener('input', handleIncomeChange);
     document.getElementById('monthSelect').addEventListener('change', updateUI);
+    document.getElementById('addExpenseBtn').addEventListener('click', addExpense);
+    document.getElementById('filterCategory').addEventListener('change', renderExpenses);
 });
 
 // Load data from localStorage
